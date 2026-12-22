@@ -1,0 +1,4 @@
+AddDefaultCharset UTF-8
+AddType text/vcard .vcf
+AddType text/x-vcard .vcf
+DirectoryIndex index.html
